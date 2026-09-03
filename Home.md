@@ -9,7 +9,7 @@ The idea is simple: creative freedom that supports a survival world instead of r
 ## Start here
 
 - [[Getting Started]] — installation, crafting, entering, and leaving
-- [[Dreamweaver's Bed]] — entering, leaving, and sharing a bed
+- [[Dreamweaver's Bed|Dreamweavers-Bed]] — entering, leaving, and sharing a bed
 - [[Dream Anchors and Inventories]] — persistent project locations and creative inventories
 - [[Figment Cage]] — controlled mob regions, charging, ranges, and loot
 - [[Protections and Blacklists]] — progression protection and illegal-content enforcement

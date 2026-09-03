@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Getting Started]]
-- [[Dreamweaver's Bed]]
+- [[Dreamweaver's Bed|Dreamweavers-Bed]]
 - [[Dream Anchors and Inventories]]
 - [[Figment Cage]]
 - [[Protections and Blacklists]]
