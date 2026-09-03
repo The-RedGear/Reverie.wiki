@@ -1,0 +1,30 @@
+# Dreamweaver's Bed
+
+The Dreamweaver's Bed is how players enter and leave the Reverie.
+
+It behaves like a bed when placed. Breaking either half drops it, even by hand, and axes mine it faster. Dreaming does not change your respawn point.
+
+## Transitions
+
+- Entry produces a wind-charge gust at the waking and arrival locations.
+- Entry plays a random variation from `entity.breeze.idle_ground`.
+- Awakening plays a random variation from `entity.breeze.slide`.
+- Dream effects are cleared on both sides of the transition.
+
+## Shared beds
+
+An Overworld bed can support multiple simultaneous dreamers up to `maxDreamersPerBed`.
+
+When the bed is already occupied, a Survival guest must hold the configured `sharedBedCostItem`. The item is consumed only when `consumeSharedBedCost` is enabled. Creative players do not pay the guest cost.
+
+Everyone entering through the same Overworld bed shares one arrival bed. The temporary arrival bed remains until the final linked dreamer leaves. Its automatic removal does not drop an item.
+
+An occupied Overworld bed receives a pearled visual effect so other players can see that it is in use.
+
+## Destruction and fallback
+
+Breaking the waking bed removes its temporary Reverie counterpart. Dreamers can still awaken through the void or an admin command. Without the original bed, awakening uses the player's stored respawn point, charged respawn anchor, or world spawn.
+
+## Ownership
+
+The first player to use an unowned waking bed becomes its recorded owner. Ownership affects persistent anchor-inventory access and can be transferred by an operator with `/reverie bed owner <player>` while looking at the bed.
