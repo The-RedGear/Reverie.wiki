@@ -23,6 +23,8 @@ When the bed is already occupied, a Survival guest must hold the configured `sha
 
 Everyone entering through the same Overworld bed shares one arrival bed. The temporary arrival bed remains until the final linked dreamer leaves. Its automatic removal does not drop an item.
 
+If the owner awakens or logs out inside the Reverie, guests receive a 60-second countdown before they are safely awakened. The countdown is cancelled if the owner returns to the same bed's active dream session before it expires. An offline owner does not allow new guests to enter.
+
 An occupied Overworld bed receives a pearled visual effect and displays its current dreamers to nearby players. The owner's name is highlighted while guest names remain white; players do not need to aim at the bed to see them.
 
 ## Destruction and fallback
