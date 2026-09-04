@@ -2,7 +2,9 @@
 
 The Dreamweaver's Bed is how players enter and leave the Reverie.
 
-The player who places a bed owns it. Its last available place is reserved for that owner, and the owner never pays the guest entry cost. Other players can still share it when the configured capacity allows.
+A crafted bed is permanently bound to its crafter. Beds found as loot or taken from the Creative inventory begin unbound and bind to the first player who places them. The binding is shown in the item tooltip and survives breaking, pickup, storage, and replacement, so another player cannot claim a stolen bed by moving it.
+
+The bed's last available place is reserved for its owner, and the owner never pays the guest entry cost. Other players can still share it when the configured capacity allows, but the owner must enter first.
 
 Sneak-use an Overworld bed to see its owner, every current dreamer, and its occupancy and capacity without entering.
 
@@ -33,4 +35,4 @@ Breaking the waking bed removes its temporary Reverie counterpart. When someone 
 
 ## Ownership
 
-The first player to use an unowned waking bed becomes its recorded owner. Ownership affects persistent anchor-inventory access and can be transferred by an operator with `/reverie bed owner <player>` while looking at the bed.
+An operator can transfer a placed bed with `/reverie bed owner <player>` while looking at it. The new owner is written to the item the next time that bed is broken.
