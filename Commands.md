@@ -67,3 +67,17 @@ The mob list is a **deny list**: every registered mob is allowed unless listed.
 |---|---|
 | `/reverie config show` | Display the active bed, inventory, overstay, cage, and purge settings. |
 | `/reverie doctor` | Validate the dimension/config and report sessions, anchors, Dream Inventories, recovery snapshots, blacklist count, purge state, and optional integrations. |
+
+## Reverie lighting
+
+The Reverie's time is shared by everyone in the dimension and remains frozen until an operator changes it.
+
+| Command | Purpose |
+|---|---|
+| `/reverie time query` | Show the current Reverie time. |
+| `/reverie time day` | Use early daylight. |
+| `/reverie time noon` | Return to the default bright lighting. |
+| `/reverie time night` | Use nighttime lighting. |
+| `/reverie time midnight` | Use the darkest nighttime lighting. |
+| `/reverie time set <ticks>` | Freeze the lighting at an exact time from 0 through 23999. |
+| `/reverie time reset` | Reset the Reverie to noon. |
