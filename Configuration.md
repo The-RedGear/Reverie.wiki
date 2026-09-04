@@ -7,10 +7,10 @@ Reverie uses a server-authoritative NeoForge server config stored per world in `
 | Key | Default | Allowed | Meaning |
 |---|---:|---:|---|
 | `maxDreamersPerBed` | `2` | 1–100 | Maximum simultaneous players linked through one Overworld bed. |
-| `sharedBedCostItem` | `minecraft:amethyst_shard` | Registered item ID or empty | Item a Survival guest must hold when joining an already occupied bed. Empty disables the cost. |
+| `sharedBedCostItem` | `minecraft:amethyst_shard` | Registered item ID or empty | Item a Survival player must hold when entering a bed they do not own, occupied or not. Empty disables the cost. |
 | `consumeSharedBedCost` | `true` | Boolean | Consume the guest item after a successful transition. |
 
-Creative-mode players bypass the guest cost and immediate transition delay.
+Bed owners enter their own bed freely. Creative-mode players bypass the guest cost and transition delay.
 
 ## `[reverie_time]`
 
