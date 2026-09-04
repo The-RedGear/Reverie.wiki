@@ -70,7 +70,7 @@ The mob list is a **deny list**: every registered mob is allowed unless listed.
 
 ## Reverie lighting
 
-The Reverie's time is shared by everyone in the dimension and remains frozen until an operator changes it.
+The Reverie's time is shared by everyone in the dimension and remains frozen until it changes. Players can advance it with a Clock, while operators retain exact control through commands.
 
 | Command | Purpose |
 |---|---|
