@@ -23,11 +23,11 @@ When the bed is already occupied, a Survival guest must hold the configured `sha
 
 Everyone entering through the same Overworld bed shares one arrival bed. The temporary arrival bed remains until the final linked dreamer leaves. Its automatic removal does not drop an item.
 
-An occupied Overworld bed receives a pearled visual effect so other players can see that it is in use.
+An occupied Overworld bed receives a pearled visual effect and displays its current dreamers to nearby players. The owner's name is highlighted while guest names remain white; players do not need to aim at the bed to see them.
 
 ## Destruction and fallback
 
-Breaking the waking bed removes its temporary Reverie counterpart. Dreamers can still awaken through the void or an admin command. Without the original bed, awakening uses the player's stored respawn point, charged respawn anchor, or world spawn.
+Breaking the waking bed removes its temporary Reverie counterpart. When someone awakens, Reverie uses Minecraft's normal bed exit search to find solid footing and clear standing space beside the bed. If the bed is missing or every exit is obstructed, the player returns to their valid respawn point, respawn anchor, or world spawn instead.
 
 ## Ownership
 
