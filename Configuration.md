@@ -20,8 +20,9 @@ Creative-mode players bypass the guest cost and immediate transition delay.
 | `clockStepTicks` | `1000` | 1–24000 | Time advanced by each Clock use. |
 | `clockCooldownTicks` | `40` | 1–1200 | Cooldown between Clock uses. Twenty ticks are approximately one second. |
 | `globalClockCooldownTicks` | `40` | 1–1200 | Shared delay before another player can change time. |
+| `returnToNoonMinutes` | `5` | 0–1440 | Minutes before player-selected lighting returns to noon. Set to `0` to disable the timer. |
 
-Use a Clock to move the shared Reverie time forward. Sneak-use it to return the dimension to noon. The Clock's cooldown overlay shows when it can be used again, and the shared cooldown prevents a group from bypassing that delay.
+Use a Clock to cycle through noon, sunset, midnight, and sunrise. Sneak-use it for precise adjustments using `clockStepTicks`. The Clock's cooldown overlay shows when it can be used again, and the shared cooldown prevents a group from bypassing that delay. Player-selected lighting returns to noon after the configured timeout or as soon as the player who selected it leaves the Reverie. Noon retains Reverie's bright blank-canvas lighting; other times show natural light and darkness.
 
 Noon retains Reverie's original bright white appearance. Darker settings temporarily expose normal block and sky lighting for lighting and spawner tests.
 
