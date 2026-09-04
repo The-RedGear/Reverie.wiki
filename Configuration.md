@@ -19,8 +19,9 @@ Creative-mode players bypass the guest cost and immediate transition delay.
 | `playerClockControl` | `true` | Boolean | Allow players to change Reverie time by using a Clock. |
 | `clockStepTicks` | `1000` | 1–24000 | Time advanced by each Clock use. |
 | `clockCooldownTicks` | `40` | 1–1200 | Cooldown between Clock uses. Twenty ticks are approximately one second. |
+| `globalClockCooldownTicks` | `40` | 1–1200 | Shared delay before another player can change time. |
 
-Use a Clock to move the shared Reverie time forward. Sneak-use it to return the dimension to noon. The Clock's cooldown overlay shows when it can be used again.
+Use a Clock to move the shared Reverie time forward. Sneak-use it to return the dimension to noon. The Clock's cooldown overlay shows when it can be used again, and the shared cooldown prevents a group from bypassing that delay.
 
 ## `[dream_inventory]`
 

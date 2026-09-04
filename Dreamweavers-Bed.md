@@ -4,6 +4,8 @@ The Dreamweaver's Bed is how players enter and leave the Reverie.
 
 The player who places a bed owns it. Its last available place is reserved for that owner, and the owner never pays the guest entry cost. Other players can still share it when the configured capacity allows.
 
+Sneak-use an Overworld bed to check whether it is yours and see its current occupancy and capacity without entering.
+
 It behaves like a bed when placed. Breaking either half drops it, even by hand, and axes mine it faster. Dreaming does not change your respawn point.
 
 ## Transitions

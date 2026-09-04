@@ -35,3 +35,4 @@ Hold a Figment Cage or spawn egg near a cage to display its chunk-aligned bounda
 - Normal mob loot is only retained when the killing blow uses an item tagged as a sword or axe, including compatible modded tools. Bare-hand kills suppress loot.
 
 Operators manage denied entity types with the [[Commands#mob-list|mob-list commands]].
+Hostile mobs created by a spawner still follow their normal darkness requirements. Change the Reverie's lighting with a Clock when testing dark rooms or mob farms.

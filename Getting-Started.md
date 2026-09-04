@@ -36,6 +36,8 @@ You arrive on the white canvas at the same X/Z coordinates and enter Creative mo
 
 Use the Dreamweaver's Bed in the Reverie to awaken. Falling into the void also awakens you safely.
 
+Grass placed near your arrival uses the color of the Overworld biome containing the bed. This also works when revisiting Reverie terrain created before biome coloring was added; existing chunks and builds are not regenerated.
+
 You return to the exact waking position recorded on entry. If the waking bed no longer exists, Reverie falls back to the player's valid respawn location, respawn anchor, or world spawn.
 
 Anything you created or collected in the dream stays there. Your waking inventory is restored when you return.
