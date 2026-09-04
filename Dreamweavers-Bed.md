@@ -4,7 +4,7 @@ The Dreamweaver's Bed is how players enter and leave the Reverie.
 
 The player who places a bed owns it. Its last available place is reserved for that owner, and the owner never pays the guest entry cost. Other players can still share it when the configured capacity allows.
 
-Sneak-use an Overworld bed to check whether it is yours and see its current occupancy and capacity without entering.
+Sneak-use an Overworld bed to see its owner, every current dreamer, and its occupancy and capacity without entering.
 
 It behaves like a bed when placed. Breaking either half drops it, even by hand, and axes mine it faster. Dreaming does not change your respawn point.
 
@@ -25,7 +25,7 @@ Everyone entering through the same Overworld bed shares one arrival bed. The tem
 
 If the owner awakens or logs out inside the Reverie, guests receive a 60-second countdown before they are safely awakened. The countdown is cancelled if the owner returns to the same bed's active dream session before it expires. An offline owner does not allow new guests to enter.
 
-An occupied Overworld bed receives a pearled visual effect and displays its current dreamers to nearby players. The owner's name is highlighted while guest names remain white; players do not need to aim at the bed to see them.
+An occupied Overworld bed receives a pearled visual effect so other players can see that it is in use. Sneak-use it for the full list of dreamers; the owner's name is highlighted while guest names remain white.
 
 ## Destruction and fallback
 
