@@ -8,14 +8,14 @@ The bed's last available place is reserved for its owner, and the owner never pa
 
 Sneak-use an Overworld bed to see its owner, every current dreamer, and its occupancy and capacity without entering.
 
+With Jade installed, looking at either side of the linked bed shows the same live owner and occupancy information. Jade only adds extra lines when a bed has special access rules or is anchored.
+
 It behaves like a bed when placed. Breaking either half drops it, even by hand, and axes mine it faster. Dreaming does not change your respawn point.
 
 ## Transitions
 
-- Entry produces a wind-charge gust at the waking and arrival locations.
-- Entry plays a random variation from `entity.breeze.idle_ground`.
-- Awakening plays a random variation from `entity.breeze.slide`.
-- Dream effects are cleared on both sides of the transition.
+- Entering and awakening provide clear visual and audio feedback to nearby players.
+- Temporary dream effects are cleared on both sides of the transition.
 
 ## Shared beds
 

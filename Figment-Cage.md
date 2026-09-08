@@ -20,15 +20,15 @@ The configured `maximumCharges` can cap the sequence below four. Charging consum
 
 ## Seeing the boundary
 
-Hold a Figment Cage or spawn egg near a cage to display its chunk-aligned boundary with themed particles.
+Hold a Figment Cage or spawn egg near a cage to display its chunk-aligned boundary.
 
 ## Mob rules
 
 - All mobs are allowed by default except the Ender Dragon and Wither.
 - Wardens and Phantoms are allowed.
 - Each cage supports up to `maximumMobs`, default 16.
-- A mob spawned outside a cage region is rejected with particles and `entity.breeze.wind_burst`.
-- A mob that leaves every cage region disappears with the same feedback.
+- A mob spawned outside a cage region is rejected with clear feedback.
+- A mob that leaves every cage region disappears.
 - Paintings, item frames, armor stands, and other decorative entities do not require a cage.
 - Mob spawner blocks are allowed by default, but spawned mobs must still satisfy cage rules.
 - Reverie mobs are one-hit kills.

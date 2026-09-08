@@ -25,6 +25,6 @@ The idea is simple: creative freedom that supports a survival world instead of r
 - Java 21 for building from source
 - Reverie installed on both server and clients
 
-Curios and Accessories are optional. Reverie supports their regular and cosmetic slots when installed.
+Curios, Accessories, Jade, and JEI are optional. Reverie supports equipped items from Curios and Accessories, bed information through Jade, and in-game feature guidance through JEI.
 
-> Reverie 0.1.0 is an alpha. Back up important worlds before installing or updating.
+> Back up important worlds before installing or updating.

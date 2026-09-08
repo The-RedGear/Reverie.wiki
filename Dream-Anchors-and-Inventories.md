@@ -6,11 +6,13 @@ Dream Anchors turn a temporary arrival point into a persistent project location.
 
 1. Enter the Reverie.
 2. Use a Respawn Anchor block on a Dreamweaver's Bed.
-3. The bed becomes permanent and plays `block.respawn_anchor.charge`.
+3. The bed becomes a permanent Dream Anchor.
 
-Sneak-use a Respawn Anchor block on the anchored bed to remove its anchor status. Removal plays `block.respawn_anchor.deplete`.
+Sneak-use a Respawn Anchor block on the anchored bed to remove its anchor status. The bed remains in place and keeps its owner.
 
-Anchored beds use a pearled shimmer. Holding a Dreamweaver's Bed in a covered Overworld chunk produces sparse End Rod particles and occasional `entity.breeze.whirl` audio.
+Anchored beds use a pearled shimmer. Holding a Dreamweaver's Bed in a covered Overworld chunk provides a subtle indication that it will connect to an existing anchor.
+
+Reverie arrival beds inherit the owner of the Overworld bed that created them. Anchoring an unclaimed bed claims it for the player creating the anchor. That ownership remains attached if the anchored bed is broken and picked up.
 
 ## Coverage
 

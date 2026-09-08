@@ -36,8 +36,18 @@ You arrive on the white canvas at the same X/Z coordinates and enter Creative mo
 
 Use the Dreamweaver's Bed in the Reverie to awaken. Falling into the void also awakens you safely.
 
-Grass placed near your arrival uses the color of the Overworld biome containing the bed. Each visited region is remembered by the world. Existing Reverie worlds learn their old project regions as they are revisited; chunks and builds are never regenerated.
+Grass in the Reverie uses a consistent plains-style color.
+
+## Finding your bed
+
+A Recovery Compass points toward the bed connected to your current dream. Sneak-use it to return safely to the bed without awakening or changing inventories. If there is no safe standing space beside the bed, the compass leaves you where you are and explains why.
+
+Outside the Reverie, the Recovery Compass returns to its normal last-death behavior.
 
 You return to the exact waking position recorded on entry. If the waking bed no longer exists, Reverie falls back to the player's valid respawn location, respawn anchor, or world spawn.
 
 Anything you created or collected in the dream stays there. Your waking inventory is restored when you return.
+
+## Advancements
+
+Reverie includes advancements for obtaining a Dreamweaver's Bed, entering the Reverie, sharing another player's dream, creating a Dream Anchor, charging a Figment Cage, safely awakening, and remaining beyond the configured warning.

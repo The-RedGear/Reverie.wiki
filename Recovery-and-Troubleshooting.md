@@ -11,6 +11,17 @@ Normal awakening:
 3. Restores the waking state.
 4. Marks the recovery snapshot complete but retains it for administrative recovery.
 
+## Self-service recovery
+
+If a failed or interrupted transition leaves an unfinished waking backup, the bed owner can recover it without an operator:
+
+1. Return to your own Dreamweaver's Bed in the Overworld.
+2. Make sure you are no longer in an active Reverie session.
+3. Sneak-use the bed with an empty hand.
+4. Read the confirmation, then repeat the action within ten seconds.
+
+The backup closes after a successful restoration so it cannot be reused. This is an emergency safeguard, not a normal inventory-management feature.
+
 ## Emergency commands
 
 Start with:
@@ -21,48 +32,44 @@ Start with:
 /reverie recovery status <player>
 ```
 
-If the player is still in an active session, prefer:
+If the player is still active in the Reverie, prefer:
 
 ```text
 /reverie awaken <player>
 ```
 
-If normal awakening cannot restore the correct state:
+If necessary, an operator can restore the latest waking backup:
 
 ```text
 /reverie recovery restore <player>
 ```
 
-That command first records the player's current state. If the restore was incorrect, reverse it with:
+Before restoring, Reverie saves the player's current state as a rollback. Use `/reverie recovery rollback <player>` if the wrong backup was restored.
 
-```text
-/reverie recovery rollback <player>
-```
+Recovery commands require the target player to be online.
 
-Do not repeatedly run restore/rollback without taking a world backup.
+## Common problems
 
-## Common issues
+### The Reverie is missing
 
-### The dimension is missing
-
-Run `/reverie doctor` and inspect the server log. Confirm the same current Reverie JAR is installed on server and client. Remove duplicate/older JARs and restart.
+Run `/reverie doctor`. Confirm that Reverie is installed on the server and every client, and that everyone is using the same version.
 
 ### A player cannot enter
 
-Check that the bed is in the Overworld, the second click occurs within five seconds, the bed is below capacity, the guest holds the configured cost, and no sleep-preventing monster is nearby. Creative players bypass the monster and guest-cost checks.
+Check that the bed is in the Overworld, the confirmation has not expired, and the bed has room. Guests may also need the owner to enter first and must offer an Amethyst Shard unless the server has changed that requirement. Nearby monsters prevent Survival players from entering.
 
-### A cage skips a range
+### A Figment Cage skips a charge level
 
-Use an empty **main hand** while sneaking. Current versions restrict the interaction to the main hand so one click changes exactly one charge.
+Use an empty main hand when removing a charge. Each interaction should change the cage by one level.
 
-### An illegal block already exists
+### Restricted content remains in the Reverie
 
-Adding it to the blocklist automatically starts an incremental loaded-chunk audit. Use `/reverie purge status`. For an immediate maintenance-window scan, use `/reverie purge force`.
+Run `/reverie purge status`. Operators can start an incremental check with `/reverie purge run` or inspect all currently loaded Reverie chunks immediately with `/reverie purge force`.
 
 ### An optional-slot effect remains active
 
-Confirm the item is actually absent from both functional and cosmetic Curios/Accessories slots, then relog. Run `/reverie audit <player>` and include the relevant mod versions in a bug report.
+Confirm that the item is absent from both functional and cosmetic Curios or Accessories slots, then reconnect. Run `/reverie audit <player>` and include the relevant mod versions when reporting the problem.
 
-## Reporting bugs
+## Reporting problems
 
-Use the [GitHub issue tracker](https://github.com/The-RedGear/Reverie/issues). Report inventory-duplication or item-loss exploits privately through [GitHub Security Advisories](https://github.com/The-RedGear/Reverie/security/advisories/new).
+Use the [issue tracker](https://github.com/The-RedGear/Reverie/issues). Report inventory duplication or item-loss problems privately through [GitHub security advisories](https://github.com/The-RedGear/Reverie/security/advisories/new).

@@ -68,6 +68,15 @@ Charge-to-region mapping is 0→1×1, 1→3×3, 2→5×5, 3→7×7, and 4→9×9
 
 Adding a block/item override always starts one incremental pass, even when recurring auditing is disabled.
 
+## `[safety_and_feedback]`
+
+| Key | Default | Allowed | Meaning |
+|---|---:|---:|---|
+| `voidRecoveryMode` | `awaken` | `awaken`, `bed`, or `disabled` | Choose whether the void awakens a player, returns them to their Reverie bed, or receives no special handling. |
+| `occupancyNotifications` | `true` | Boolean | Notify bed owners when guests enter or leave their shared dream. |
+| `auditLog` | `true` | Boolean | Record important transitions, recovery actions, and administrative bed changes in the server log. |
+| `reducedParticles` | `false` | Boolean | Reduce recurring guidance effects while retaining important feedback. |
+
 ## Invalid values
 
 Numeric values outside their declared range are rejected by NeoForge's config system. Unknown item/effect identifiers are reported at startup and by `/reverie doctor`; the affected optional mechanic is disabled safely instead of crashing world creation.

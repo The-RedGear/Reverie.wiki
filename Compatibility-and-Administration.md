@@ -6,6 +6,14 @@ Reverie supports functional and cosmetic slots from both Curios and Accessories.
 
 Neither mod is required. Support activates when one is installed.
 
+## Jade and JEI
+
+Jade can show a Dreamweaver's Bed owner, current dreamers, capacity, special access rules, and whether the Reverie bed is anchored. A Reverie-side bed uses the live information from the Overworld bed connected to that player's dream. Ordinary default access and temporary-bed labels are hidden to keep the display concise.
+
+JEI adds short information pages for Dreamweaver's Beds and Figment Cages, including the default Amethyst Shard guest offering and basic Dream Anchor instructions.
+
+Both integrations are optional. Reverie runs normally without either mod.
+
 ## Dedicated servers
 
 - Install the same Reverie version on server and clients.
@@ -23,10 +31,13 @@ Reverie stores separate records for:
 - Dream Anchors
 - Waking-to-dream bed links and occupants
 - Bed ownership
+- Bed access policies, invitations, and temporary hosts
 - Anchor-scoped Dream Inventories
 - Figment Cage positions and ranges
 - Block/item allow/deny overrides
 - Mob deny-list overrides
+
+When enabled in the server configuration, Reverie also writes a concise audit trail for important transitions, recovery actions, and administrative bed changes.
 
 Current saves include an explicit schema version. Older pre-versioned 0.1.0 data is read with default-safe handling for absent fields and malformed entries are ignored where applicable rather than failing the world load.
 

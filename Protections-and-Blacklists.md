@@ -11,11 +11,11 @@ Reverie is designed to provide creative freedom without transferring creative ad
 - Food remains full with zero saturation and exhaustion gain.
 - Active potion and status effects are cleared on entry and awakening.
 - Player damage and player-versus-player damage are canceled.
-- Vanilla and third-party advancement progress is blocked. Reverie's own three onboarding advancements are allowed.
+- Vanilla and third-party advancement progress is blocked. Reverie's own advancements can still be earned when their Reverie milestones are completed.
 
 ## World protections
 
-- Explosion visuals and sounds may occur, but explosions cannot destroy blocks.
+- Explosions cannot destroy blocks.
 - Nether portal creation, End portal activation, and unauthorized dimension travel are blocked.
 - Falling into the void awakens rather than killing the player.
 - Illegal block states are rejected at the dimension level, including many automated and schematic placement paths.

@@ -49,8 +49,15 @@ The mob list is a **deny list**: every registered mob is allowed unless listed.
 | `/reverie anchors list` | List all registered Dream Anchor positions. |
 | `/reverie anchors remove <pos>` | Remove an anchor record at a loaded position and clear its visual state. |
 | `/reverie bed owner <player>` | Transfer the Overworld Dreamweaver's Bed currently under the operator's crosshair to an online player. Range is six blocks. |
+| `/reverie bed permission <default\|private\|public>` | Change access for the Overworld bed under the operator's crosshair. Default keeps the normal owner-first rules. |
+| `/reverie bed invite <player>` | Invite a player to the targeted bed. |
+| `/reverie bed uninvite <player>` | Remove a player's invitation from the targeted bed. |
+| `/reverie bed host set <player>` | Assign an online player as the targeted bed's temporary active host. |
+| `/reverie bed host reset` | Return hosting responsibility to the targeted bed's owner. |
 | `/reverie inventory clear <player> <anchor>` | Delete one player's saved Dream Inventory for a loaded anchor position. |
 | `/reverie cleanup` | Remove stale bed-owner, bed-link, temporary-bed, and anchor records whose blocks no longer exist. |
+
+Bed access commands act on the Overworld Dreamweaver's Bed the operator is looking at.
 
 ## Purging
 
@@ -66,7 +73,7 @@ The mob list is a **deny list**: every registered mob is allowed unless listed.
 | Command | Purpose |
 |---|---|
 | `/reverie config show` | Display the active bed, inventory, overstay, cage, and purge settings. |
-| `/reverie doctor` | Validate the dimension/config and report sessions, anchors, Dream Inventories, recovery snapshots, blacklist count, purge state, and optional integrations. |
+| `/reverie doctor` | Validate the dimension and configuration, then summarize sessions, recovery safety, access overrides, notifications, audit status, and optional integrations. |
 
 ## Reverie lighting
 
