@@ -15,6 +15,7 @@ All Reverie commands require permission level 2. Player names, registry identifi
 | Command | Purpose |
 |---|---|
 | `/reverie recovery status <player>` | Show whether a waking snapshot exists, whether it represents an active dream, and whether rollback is available. |
+| `/reverie recovery history <player>` | Show the player's recent recovery history. |
 | `/reverie recovery restore <player>` | Restore the latest waking backup. Reverie first captures the player's current state as a rollback. |
 | `/reverie recovery rollback <player>` | Undo an accidental recovery restore using the automatically captured pre-restore state. |
 
@@ -29,6 +30,8 @@ Recovery commands require the target player to be online.
 | `/reverie blocklist remove <id>` | Persistently allow an identifier, overriding a built-in tag entry. |
 | `/reverie blocklist remove hand` | Allow the held item and its block form when applicable. |
 | `/reverie blocklist list` | List additions and explicit removals for blocks and items. |
+
+`block` is an alias for `add`, and `allow` is an alias for `remove`.
 
 Adding a new entry starts one incremental loaded-chunk audit immediately.
 
@@ -77,7 +80,7 @@ Bed access commands act on the Overworld Dreamweaver's Bed the operator is looki
 
 ## Reverie lighting
 
-The Reverie's time is shared by everyone in the dimension and remains frozen until it changes. Players can advance it with a Clock, while operators retain exact control through commands.
+Clock previews are personal to each dreamer. Right-click cycles named presets, and sneak-right-click returns to the Reverie's normal lighting. Operators retain exact control over the underlying Reverie time through commands.
 
 | Command | Purpose |
 |---|---|

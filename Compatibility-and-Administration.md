@@ -8,7 +8,7 @@ Neither mod is required. Support activates when one is installed.
 
 ## Jade and JEI
 
-Jade can show a Dreamweaver's Bed owner, current dreamers, capacity, special access rules, and whether the Reverie bed is anchored. A Reverie-side bed uses the live information from the Overworld bed connected to that player's dream. Ordinary default access and temporary-bed labels are hidden to keep the display concise.
+Jade can show a Dreamweaver's Bed owner, current dreamers, capacity, special access rules, Dream Anchor status, and anchor name. A Reverie-side bed uses the live information from its connected Overworld bed. Jade also shows a Figment Cage's charge, range, and current mob capacity. Ordinary default access and temporary-bed labels are hidden to keep the display concise.
 
 JEI adds short information pages for Dreamweaver's Beds and Figment Cages, including the default Amethyst Shard guest offering and basic Dream Anchor instructions.
 
@@ -36,6 +36,10 @@ Reverie stores separate records for:
 - Figment Cage positions and ranges
 - Block/item allow/deny overrides
 - Mob deny-list overrides
+- Dream Imprints
+- Recovery Compass bed destinations
+- Dream Bookmarks and their per-dream selections
+- Recovery history
 
 When enabled in the server configuration, Reverie also writes a concise audit trail for important transitions, recovery actions, and administrative bed changes.
 

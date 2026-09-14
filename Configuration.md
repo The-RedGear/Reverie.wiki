@@ -18,12 +18,12 @@ Bed owners enter their own bed freely. Guests can only join after the owner has 
 | Key | Default | Allowed | Meaning |
 |---|---:|---:|---|
 | `playerClockControl` | `true` | Boolean | Allow players to change Reverie time by using a Clock. |
-| `clockStepTicks` | `1000` | 1–24000 | Time advanced by each Clock use. |
+| `clockStepTicks` | `1000` | 1–24000 | Legacy precision value retained for configuration compatibility. |
 | `clockCooldownTicks` | `40` | 1–1200 | Cooldown between Clock uses. Twenty ticks are approximately one second. |
-| `globalClockCooldownTicks` | `40` | 1–1200 | Shared delay before another player can change time. |
+| `globalClockCooldownTicks` | `40` | 1–1200 | Legacy shared cooldown retained for configuration compatibility. |
 | `returnToNoonMinutes` | `5` | 0–1440 | Minutes before player-selected lighting returns to noon. Set to `0` to disable the timer. |
 
-Use a Clock to cycle through noon, sunset, midnight, and sunrise. Sneak-use it for precise adjustments using `clockStepTicks`. The Clock's cooldown overlay shows when it can be used again, and the shared cooldown prevents a group from bypassing that delay. Player-selected lighting returns to noon after the configured timeout or as soon as the player who selected it leaves the Reverie. Noon retains Reverie's bright blank-canvas lighting; other times show natural light and darkness.
+Right-click a Clock to cycle through personal lighting presets. Sneak-right-click to return to the Reverie's normal lighting. A player's preview does not change what other players see. Player-selected lighting returns to normal after the configured timeout or when that player leaves the Reverie.
 
 Noon retains Reverie's original bright white appearance. Darker settings temporarily expose normal block and sky lighting for lighting and spawner tests.
 
@@ -40,6 +40,7 @@ Only anchored, authorized project locations persist dream inventories.
 | Key | Default | Allowed | Meaning |
 |---|---:|---:|---|
 | `warningMinutes` | `45` | 0–10080 | Minutes before the warning and wake-effect eligibility. Zero disables the warning/effect threshold. |
+| `warningGraceMinutes` | `5` | 0–10080 | Minutes after the warning before the wake-up effect becomes eligible. |
 | `maximumDreamMinutes` | `60` | 0–10080 | Minutes before automatic awakening. Zero disables forced waking. |
 | `wakeUpEffect` | `minecraft:slowness` | Registered effect ID or empty | Effect applied after awakening if the warning threshold was reached. Empty disables it. |
 | `wakeUpEffectSeconds` | `240` | 1–86400 | Wake-up effect duration in seconds. |
@@ -76,6 +77,7 @@ Adding a block/item override always starts one incremental pass, even when recur
 | `occupancyNotifications` | `true` | Boolean | Notify bed owners when guests enter or leave their shared dream. |
 | `auditLog` | `true` | Boolean | Record important transitions, recovery actions, and administrative bed changes in the server log. |
 | `reducedParticles` | `false` | Boolean | Reduce recurring guidance effects while retaining important feedback. |
+| `automaticSafetyChecks` | `true` | Boolean | Verify active recovery backups and warn dreamers when their waking bed becomes unsafe. |
 
 ## Invalid values
 

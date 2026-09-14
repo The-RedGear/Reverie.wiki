@@ -40,7 +40,9 @@ Grass in the Reverie uses a consistent plains-style color.
 
 ## Finding your bed
 
-A Recovery Compass points toward the bed connected to your current dream. Sneak-use it to return safely to the bed without awakening or changing inventories. If there is no safe standing space beside the bed, the compass leaves you where you are and explains why.
+A Recovery Compass points toward the Dreamweaver's Bed connected to your current dream. Use it to open the destination menu. Use the Compass on another Dreamweaver's Bed to save or remove that bed as a destination.
+
+Players without a saved Dream Inventory or Dream Imprint receive a Recovery Compass when entering. Saved destinations belong to the player rather than the item, so replacing or losing the Compass does not erase them.
 
 Outside the Reverie, the Recovery Compass returns to its normal last-death behavior.
 
@@ -50,4 +52,6 @@ Anything you created or collected in the dream stays there. Your waking inventor
 
 ## Advancements
 
-Reverie includes advancements for obtaining a Dreamweaver's Bed, entering the Reverie, sharing another player's dream, creating a Dream Anchor, charging a Figment Cage, safely awakening, and remaining beyond the configured warning.
+Reverie includes advancements for obtaining a Dreamweaver's Bed, entering and sharing dreams, creating and naming a Dream Anchor, charging a Figment Cage, safely awakening, creating a Dream Imprint, previewing lighting, saving a bed, and traveling with the Recovery Compass.
+
+See [[Advancements]] for the complete list.
