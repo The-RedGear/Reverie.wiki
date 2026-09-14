@@ -21,7 +21,7 @@ It behaves like a bed when placed. Breaking either half drops it, even by hand, 
 
 An Overworld bed can support multiple simultaneous dreamers up to `maxDreamersPerBed`.
 
-When the bed is already occupied, a Survival guest must hold the configured `sharedBedCostItem`. The item is consumed only when `consumeSharedBedCost` is enabled. Creative players do not pay the guest cost.
+When entering someone else's bed, a Survival guest must hold the configured `sharedBedCostItem`—an [[Amethyst Shard]] by default. The item is consumed only when `consumeSharedBedCost` is enabled. Creative players do not pay the guest cost.
 
 Everyone entering through the same Overworld bed shares one arrival bed. The temporary arrival bed remains until the final linked dreamer leaves. Its automatic removal does not drop an item.
 

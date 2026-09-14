@@ -11,8 +11,13 @@ The idea is simple: creative freedom that supports a survival world instead of r
 - [[Getting Started]] — installation, crafting, entering, and leaving
 - [[Dreamweaver's Bed|Dreamweavers-Bed]] — entering, leaving, and sharing a bed
 - [[Dream Anchors and Inventories]] — persistent project locations and creative inventories
-- [[Recovery Compass and Bookmarks]] — saving and traveling between dream destinations
-- [[Dream Imprints]] — starting inventories for temporary dreams
+- [[Recovery Compass]] — saving and traveling between dream destinations
+- [[Book]] — creating a starting inventory for temporary dreams
+- [[Name Tag]] — naming Dream Anchors and creating Dream Bookmarks
+- [[Clock]] — previewing personal lighting
+- [[Respawn Anchor]] — creating and removing Dream Anchors
+- [[Amethyst Shard]] — entering another player's shared dream
+- [[Echo Shard]] — charging Figment Cages
 - [[Figment Cage]] — controlled mob regions, charging, ranges, and loot
 - [[Advancements]] — the progression path that introduces Reverie's features
 - [[Protections and Blacklists]] — progression protection and illegal-content enforcement

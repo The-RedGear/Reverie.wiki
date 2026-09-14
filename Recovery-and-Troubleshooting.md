@@ -56,7 +56,7 @@ Run `/reverie doctor`. Confirm that Reverie is installed on the server and every
 
 ### A player cannot enter
 
-Check that the bed is in the Overworld, the confirmation has not expired, and the bed has room. Guests may also need the owner to enter first and must offer an Amethyst Shard unless the server has changed that requirement. Nearby monsters prevent Survival players from entering.
+Check that the bed is in the Overworld, the confirmation has not expired, and the bed has room. Guests may also need the owner to enter first and must offer an [[Amethyst Shard]] unless the server has changed that requirement. Nearby monsters prevent Survival players from entering.
 
 ### A Figment Cage skips a charge level
 

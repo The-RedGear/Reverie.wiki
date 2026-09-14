@@ -4,9 +4,20 @@
 - [[Getting Started]]
 - [[Dreamweaver's Bed|Dreamweavers-Bed]]
 - [[Dream Anchors and Inventories]]
-- [[Recovery Compass and Bookmarks]]
-- [[Dream Imprints]]
 - [[Figment Cage]]
+
+**Vanilla Item Interactions**
+
+- [[Recovery Compass]]
+- [[Clock]]
+- [[Book]]
+- [[Name Tag]]
+- [[Respawn Anchor]]
+- [[Amethyst Shard]]
+- [[Echo Shard]]
+- [[Spawn Eggs]]
+- [[Swords and Axes]]
+
 - [[Advancements]]
 - [[Protections and Blacklists]]
 - [[Configuration]]

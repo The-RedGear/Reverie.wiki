@@ -54,4 +54,4 @@ Anything you created or collected in the dream stays there. Your waking inventor
 
 Reverie includes advancements for obtaining a Dreamweaver's Bed, entering and sharing dreams, creating and naming a Dream Anchor, charging a Figment Cage, safely awakening, creating a Dream Imprint, previewing lighting, saving a bed, and traveling with the Recovery Compass.
 
-See [[Advancements]] for the complete list.
+See [[Advancements]] for the complete list. Every vanilla item with a Reverie interaction also has its own page in the wiki sidebar.

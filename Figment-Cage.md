@@ -6,7 +6,7 @@ The cage is available from the Functional Blocks creative tab inside the creativ
 
 ## Charging
 
-Use the configured `chargeItem`—an Echo Shard by default—on a cage to add one charge. Sneak-use the cage with an empty main hand to remove one charge. Each successful interaction uses exactly one step.
+Use the configured `chargeItem`—an [[Echo Shard]] by default—on a cage to add one charge. Sneak-use the cage with an empty main hand to remove one charge. Each successful interaction uses exactly one step.
 
 | Charges | Region | Emitted light |
 |---:|---:|---:|
@@ -20,7 +20,7 @@ The configured `maximumCharges` can cap the sequence below four. Charging consum
 
 ## Seeing the boundary
 
-Hold a Figment Cage or spawn egg near a cage to display its chunk-aligned boundary.
+Hold a Figment Cage or [[Spawn Egg|Spawn-Eggs]] near a cage to display its chunk-aligned boundary.
 
 ## Mob rules
 
@@ -32,7 +32,7 @@ Hold a Figment Cage or spawn egg near a cage to display its chunk-aligned bounda
 - Paintings, item frames, armor stands, and other decorative entities do not require a cage.
 - Mob spawner blocks are allowed by default, but spawned mobs must still satisfy cage rules.
 - Reverie mobs are one-hit kills.
-- Normal mob loot is only retained when the killing blow uses an item tagged as a sword or axe, including compatible modded tools. Bare-hand kills suppress loot.
+- Normal mob loot is only retained when the killing blow uses a [[Sword or Axe|Swords-and-Axes]], including compatible modded tools. Bare-hand kills suppress loot.
 
 Operators manage denied entity types with the [[Commands#mob-list|mob-list commands]].
 Vanilla mob spawners work inside a Figment Cage region without requiring darkness. The cage still enforces its region, mob deny list, collision checks, and population cap.

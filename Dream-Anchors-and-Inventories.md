@@ -22,7 +22,7 @@ Creating an anchor whose region overlaps another requires confirmation. When mor
 
 ## Naming anchors
 
-Use a renamed Name Tag on a Dream Anchor to name it. The name appears in Jade, overlap warnings, and the Overworld guidance for beds inside its region. Only the bed owner or an administrator can rename it.
+Use a [[renamed Name Tag|Name-Tag]] on a Dream Anchor to name it. The name appears in Jade, overlap warnings, and the Overworld guidance for beds inside its region. Only the bed owner or an administrator can rename it.
 
 ## Dream Inventories
 
@@ -33,7 +33,7 @@ When `anchorScopedInventories` is enabled:
 - Entering through another anchor loads a different inventory.
 - Curios and Accessories functional and cosmetic slots are included when those mods are installed.
 - A guest using another player's bed does not receive persistent creative-inventory access.
-- Unanchored beds can use a [[Dream Imprint|Dream-Imprints]] as their starting inventory.
+- Unanchored beds can use a [[Dream Imprint created with a Book|Book]] as their starting inventory.
 
 Dream Inventories never replace the waking-inventory backup. They exist only inside Reverie.
 
