@@ -4,7 +4,7 @@ The Dreamweaver's Bed is how players enter and leave the Reverie.
 
 A crafted bed is permanently bound to its crafter. Beds found as loot or taken from the Creative inventory begin unbound and bind to the first player who places them. The binding is shown in the item tooltip and survives breaking, pickup, storage, and replacement, so another player cannot claim a stolen bed by moving it.
 
-The bed's last available place is reserved for its owner, and the owner never pays the guest entry cost. Other players can still share it when the configured capacity allows, but the owner must enter first.
+The bed's last available place is reserved for its owner. Other players can share it when the configured capacity allows, but the owner must enter first unless an administrator changes that bed's access.
 
 Sneak-use an Overworld bed to see its owner, every current dreamer, and its occupancy and capacity without entering.
 
@@ -21,8 +21,6 @@ It behaves like a bed when placed. Breaking either half drops it, even by hand, 
 
 An Overworld bed can support multiple simultaneous dreamers up to `maxDreamersPerBed`.
 
-When entering someone else's bed, a Survival guest must hold the configured `sharedBedCostItem`—an [[Amethyst Shard]] by default. The item is consumed only when `consumeSharedBedCost` is enabled. Creative players do not pay the guest cost.
-
 Everyone entering through the same Overworld bed shares one arrival bed. The temporary arrival bed remains until the final linked dreamer leaves. Its automatic removal does not drop an item.
 
 If the owner awakens or logs out inside the Reverie, guests receive a 60-second countdown before they are safely awakened. The countdown is cancelled if the owner returns to the same bed's active dream session before it expires. An offline owner does not allow new guests to enter.
@@ -36,3 +34,12 @@ Breaking the waking bed removes its temporary Reverie counterpart. When someone 
 ## Ownership
 
 An operator can transfer a placed bed with `/reverie bed owner <player>` while looking at it. The new owner is written to the item the next time that bed is broken.
+
+## Bed upgrades and resources
+
+- [[Amethyst Shard]] adds Dream Time.
+- [[Phantom Membrane]] reduces Drowsiness.
+- [[Nether Star]] unlocks Starbound.
+- [[Respawn Anchor]] creates a Dream Anchor inside the Reverie.
+- [[Book]] records a Dream Imprint at a temporary bed.
+- [[Name Tag]] names a Dream Anchor.

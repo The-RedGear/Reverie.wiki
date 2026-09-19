@@ -10,16 +10,14 @@ The idea is simple: creative freedom that supports a survival world instead of r
 
 - [[Getting Started]] — installation, crafting, entering, and leaving
 - [[Dreamweaver's Bed|Dreamweavers-Bed]] — entering, leaving, and sharing a bed
+- [[Dream Time and Drowsiness]] — time limits, refueling, overtime, and recovery
+- [[Starbound]] — the permanent Nether Star upgrade
 - [[Dream Anchors and Inventories]] — persistent project locations and creative inventories
-- [[Recovery Compass]] — saving and traveling between dream destinations
-- [[Book]] — creating a starting inventory for temporary dreams
-- [[Name Tag]] — naming Dream Anchors and creating Dream Bookmarks
-- [[Clock]] — previewing personal lighting
-- [[Respawn Anchor]] — creating and removing Dream Anchors
-- [[Amethyst Shard]] — entering another player's shared dream
-- [[Echo Shard]] — charging Figment Cages
+- [[Dream Imprints]] — starting inventories for temporary dreams
+- [[Recovery Compass]] — destinations, saved beds, inventory loading, and area controls
+- [[Do Not Disturb]] — Builder and Visitor roles for protected work areas
 - [[Figment Cage]] — controlled mob regions, charging, ranges, and loot
-- [[Advancements]] — the progression path that introduces Reverie's features
+- [[Advancements]] — progression and in-game guidance
 - [[Protections and Blacklists]] — progression protection and illegal-content enforcement
 - [[Configuration]] — every server option, default, range, and effect
 - [[Commands]] — complete operator command reference
@@ -34,5 +32,9 @@ The idea is simple: creative freedom that supports a survival world instead of r
 - Reverie installed on both server and clients
 
 Curios, Accessories, Jade, and JEI are optional. Reverie supports equipped items from Curios and Accessories, bed information through Jade, and in-game feature guidance through JEI.
+
+## Gameplay items
+
+Each vanilla item with a Reverie interaction has its own page: [[Clock]], [[Recovery Compass]], [[Amethyst Shard]], [[Phantom Membrane]], [[Nether Star]], [[Respawn Anchor]], [[Book]], [[Name Tag]], and [[Echo Shard]].
 
 > Back up important worlds before installing or updating.

@@ -15,9 +15,9 @@ All Reverie commands require permission level 2. Player names, registry identifi
 | Command | Purpose |
 |---|---|
 | `/reverie recovery status <player>` | Show whether a waking snapshot exists, whether it represents an active dream, and whether rollback is available. |
-| `/reverie recovery history <player>` | Show the player's recent recovery history. |
 | `/reverie recovery restore <player>` | Restore the latest waking backup. Reverie first captures the player's current state as a rollback. |
 | `/reverie recovery rollback <player>` | Undo an accidental recovery restore using the automatically captured pre-restore state. |
+| `/reverie recovery history <player>` | Show recent recovery activity for a player. |
 
 Recovery commands require the target player to be online.
 
@@ -30,8 +30,6 @@ Recovery commands require the target player to be online.
 | `/reverie blocklist remove <id>` | Persistently allow an identifier, overriding a built-in tag entry. |
 | `/reverie blocklist remove hand` | Allow the held item and its block form when applicable. |
 | `/reverie blocklist list` | List additions and explicit removals for blocks and items. |
-
-`block` is an alias for `add`, and `allow` is an alias for `remove`.
 
 Adding a new entry starts one incremental loaded-chunk audit immediately.
 
@@ -75,16 +73,18 @@ Bed access commands act on the Overworld Dreamweaver's Bed the operator is looki
 
 | Command | Purpose |
 |---|---|
-| `/reverie config show` | Display the active bed, inventory, overstay, cage, and purge settings. |
+| `/reverie config show` | Display the active bed, inventory, Dream Time, cage, and purge settings. |
 | `/reverie doctor` | Validate the dimension and configuration, then summarize sessions, recovery safety, access overrides, notifications, audit status, and optional integrations. |
 
-## Reverie lighting
+## Dream Time and Reverie lighting
 
-Clock previews are personal to each dreamer. Right-click cycles named presets, and sneak-right-click returns to the Reverie's normal lighting. Operators retain exact control over the underlying Reverie time through commands.
+Clock previews are personal. Operators retain exact control over the Reverie's default lighting and can adjust player Dream Time.
 
 | Command | Purpose |
 |---|---|
 | `/reverie time query` | Show the current Reverie time. |
+| `/reverie time add <player> <minutes>` | Add Dream Time to a player. |
+| `/reverie time remove <player> <minutes>` | Remove Dream Time from a player. |
 | `/reverie time day` | Use early daylight. |
 | `/reverie time noon` | Return to the default bright lighting. |
 | `/reverie time night` | Use nighttime lighting. |

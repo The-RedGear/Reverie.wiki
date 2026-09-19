@@ -1,25 +1,33 @@
 # Recovery Compass
 
-The Recovery Compass is the Reverie's travel tool.
+The vanilla Recovery Compass is Reverie's navigation and area-control tool.
+
+Players entering without a saved Dream Inventory or Dream Imprint receive one by default. Servers can change the default starting items.
 
 ## Destination menu
 
-Use the Compass inside the Reverie to open Dream Destinations. The Dreamweaver's Bed connected to the current dream is always listed.
+Use the compass in the Reverie to open Dream Destinations. From this menu you can:
 
-Selecting an available destination teleports the player there without awakening or changing inventories. Missing, obstructed, unloaded, out-of-bounds, and otherwise unsafe destinations cannot be selected.
+- Return to the Dreamweaver's Bed used to enter
+- Travel to saved Dream Anchors and bookmarks
+- Load the Dream Inventory stored at a saved anchor
+- Configure [[Do Not Disturb]] and nearby player roles
+
+Unavailable or unsafe destinations cannot be selected.
+
+Saved destinations belong to the player, not the individual compass. Dropping, replacing, or awakening without the item does not erase them. Destroying a saved bed removes its destination.
 
 ## Saving beds
 
-Use the Compass on another Dreamweaver's Bed to save that bed. Use it on the same bed again to remove it.
+Use a Recovery Compass on a Dreamweaver's Bed in the Reverie to add or remove that bed as a destination. This interaction no longer awakens the player.
 
-Saved beds belong to the player, not the Compass item. They remain available after awakening and after the Compass is lost or replaced. Destroying a saved bed removes it from the list.
+Named Dream Anchors use their anchor name in the menu. Other beds use the Dreamweaver's Bed name and coordinates.
 
-Named Dream Anchors use their anchor name. Unnamed beds use the Dreamweaver's Bed name and coordinates.
+## Recipe
 
-## Dream Bookmarks
+Craft a Compass with one Echo Shard on each side:
 
-Locations saved with a [[Name Tag]] also appear in the Compass menu. Bookmarks are stored separately for each dream.
+| Echo Shard | Compass | Echo Shard |
+|---|---|---|
 
-Players without a saved Dream Inventory or Dream Imprint receive a Recovery Compass when entering the Reverie.
-
-Outside the Reverie, the Recovery Compass keeps its normal last-death behavior.
+Outside the Reverie, the item keeps its normal last-death behavior.

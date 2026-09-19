@@ -1,15 +1,13 @@
 # Echo Shard
 
-The Echo Shard charges a Figment Cage and expands the region where mobs can exist.
+Echo Shards have two Reverie uses.
 
-Use an Echo Shard on a Figment Cage to add one charge. Each charge expands the cage by one step, up to the configured maximum.
+## Figment Cages
 
-| Charges | Region |
-|---:|---:|
-| 0 | 1×1 chunk |
-| 1 | 3×3 chunks |
-| 2 | 5×5 chunks |
-| 3 | 7×7 chunks |
-| 4 | 9×9 chunks |
+Use an Echo Shard on a Figment Cage to increase its range by one step. See [[Figment Cage]] for charge levels and mob rules.
 
-Sneak-use the cage with an empty main hand to remove one charge. See [[Figment Cage]] for mob limits and boundary guidance.
+Sneak-use the cage with an empty main hand to remove one charge.
+
+## Recovery Compass
+
+A Recovery Compass is crafted from a Compass with one Echo Shard on each side. See [[Recovery Compass]] for navigation and Do Not Disturb controls.

@@ -37,6 +37,8 @@ When `anchorScopedInventories` is enabled:
 
 Dream Inventories never replace the waking-inventory backup. They exist only inside Reverie.
 
+The [[Recovery Compass]] lists saved anchors. Selecting one travels to it; shift-clicking it loads that anchor's saved Dream Inventory.
+
 ## Moving and removing anchors
 
 An anchored bed may be moved within the Reverie, but unlink it first so the saved anchor record remains consistent. Operators can inspect and remove records with `/reverie anchors list`, `/reverie anchors remove <pos>`, and `/reverie cleanup`.

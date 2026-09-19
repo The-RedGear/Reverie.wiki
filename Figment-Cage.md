@@ -34,5 +34,5 @@ Hold a Figment Cage or [[Spawn Egg|Spawn-Eggs]] near a cage to display its chunk
 - Reverie mobs are one-hit kills.
 - Normal mob loot is only retained when the killing blow uses a [[Sword or Axe|Swords-and-Axes]], including compatible modded tools. Bare-hand kills suppress loot.
 
-Operators manage denied entity types with the [[Commands#mob-list|mob-list commands]].
+Operators manage denied entity types with the [[mob-list commands|Commands#mob-list]].
 Vanilla mob spawners work inside a Figment Cage region without requiring darkness. The cage still enforces its region, mob deny list, collision checks, and population cap.

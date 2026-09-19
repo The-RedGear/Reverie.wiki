@@ -23,10 +23,11 @@ There is also a 0.5% chance for a Dreamweaver's Bed to appear through the Ancien
 
 ## Entering the Reverie
 
-1. Place a Dreamweaver's Bed in the Overworld.
-2. Use it once to receive the confirmation prompt.
-3. Use it again within five seconds.
-4. A Survival player lies down for two seconds before transitioning. Creative players transition immediately.
+1. Place your Dreamweaver's Bed in the Overworld.
+2. Make sure you have Dream Time remaining.
+3. Use the bed once to receive the confirmation prompt.
+4. Use it again within five seconds.
+5. A Survival player lies down briefly before transitioning. Creative players transition immediately.
 
 Nearby monsters that prevent normal sleep also prevent Survival players from entering. Creative players bypass that danger check.
 
@@ -38,20 +39,18 @@ Use the Dreamweaver's Bed in the Reverie to awaken. Falling into the void also a
 
 Grass in the Reverie uses a consistent plains-style color.
 
+## Your first Dream Time
+
+Players begin with a configurable Dream Time reserve. Use [[Amethyst Shards|Amethyst-Shard]] on your own bed to add time. Staying after the reserve empties creates [[Drowsiness|Dream-Time-and-Drowsiness]], which must clear before entering again.
+
 ## Finding your bed
 
-A Recovery Compass points toward the Dreamweaver's Bed connected to your current dream. Use it to open the destination menu. Use the Compass on another Dreamweaver's Bed to save or remove that bed as a destination.
+Use the [[Recovery Compass]] to return to the connected bed, save destinations, visit anchors, or manage a [[Do Not Disturb]] zone.
 
-Players without a saved Dream Inventory or Dream Imprint receive a Recovery Compass when entering. Saved destinations belong to the player rather than the item, so replacing or losing the Compass does not erase them.
-
-Outside the Reverie, the Recovery Compass returns to its normal last-death behavior.
-
-You return to the exact waking position recorded on entry. If the waking bed no longer exists, Reverie falls back to the player's valid respawn location, respawn anchor, or world spawn.
+When awakening, Reverie finds a safe position beside the waking bed. If that is unavailable, it uses the player's valid respawn location or world spawn.
 
 Anything you created or collected in the dream stays there. Your waking inventory is restored when you return.
 
 ## Advancements
 
-Reverie includes advancements for obtaining a Dreamweaver's Bed, entering and sharing dreams, creating and naming a Dream Anchor, charging a Figment Cage, safely awakening, creating a Dream Imprint, previewing lighting, saving a bed, and traveling with the Recovery Compass.
-
-See [[Advancements]] for the complete list. Every vanilla item with a Reverie interaction also has its own page in the wiki sidebar.
+Reverie includes advancements for its main progression and teaching moments, including Dream Time, Dream Imprints, lighting previews, anchors, Figment Cages, Starbound, and Do Not Disturb.

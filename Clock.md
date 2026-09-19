@@ -1,12 +1,10 @@
 # Clock
 
-The Clock previews different lighting conditions inside the Reverie.
+The vanilla Clock controls your personal Reverie lighting preview.
 
-- Right-click to cycle through the named lighting presets.
-- Sneak-right-click to return to the Reverie's normal lighting.
+- **Use:** cycle through the named lighting presets.
+- **Sneak-use:** return to Reverie's normal noon lighting.
 
-Lighting previews are personal. Using a Clock does not change what other players see and does not change the Overworld time.
+The preview affects only the player using the Clock. It does not change the Overworld, weather, mob behavior, or another player's view. The item cooldown prevents rapid flashing.
 
-The Clock has a short cooldown between uses. Personal lighting returns to normal after the configured timeout or when the player leaves the Reverie.
-
-Server operators can disable player Clock control. See [[Configuration#reverie_time]] and [[Commands#reverie-lighting]].
+Server owners can disable player Clock control or change its cooldown. Operators can still set the dimension's default lighting with [[Commands#reverie-lighting]].
